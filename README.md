@@ -3,6 +3,12 @@
 **Kasir UMKM** is a native Android Point of Sale (POS) application built for local micro, small, and medium enterprises (MSMEs / UMKM). Designed with an offline-first architecture, it ensures uninterrupted daily sales operations without requiring a constant internet connection, while offering one-tap cloud backup to Google Sheets and local Excel reporting.
 
 ---
+## 📸 Screenshots
+
+| Home | Transaction Detail | Transaction History | Date Selection | Google Sheets Sync |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="screenshots/Screenshot_20261119-075722_Kasir UMKM.png" width="200" alt="Home"> | <img src="screenshots/Screenshot_20261119-075750_Kasir UMKM.png" width="200" alt="Transaction Detail"> | <img src="screenshots/Screenshot_20261119-075758_Kasir UMKM.png" width="200" alt="Transaction History"> | <img src="screenshots/Screenshot_20261119-075808_Kasir UMKM.png" width="350" alt="Date Selection"> | <img src="screenshots/Screenshot_20261119-075818_Kasir UMKM.png" width="350" alt="Google Sheets Sync"> |
+---
 
 ## Key Features
 
