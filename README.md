@@ -5,9 +5,9 @@
 ---
 ## 📸 Screenshots
 
-| Home | Transaction Detail | Transaction History | Date Selection | Google Sheets Sync |
-| :---: | :---: | :---: | :---: | :---: |
-| <img src="screenshots/Screenshot_20261119-075722_Kasir UMKM.png" width="350" alt="Home"> | <img src="screenshots/Screenshot_20261119-075750_Kasir UMKM.png" width="350" alt="Transaction Detail"> | <img src="screenshots/Screenshot_20261119-075758_Kasir UMKM.png" width="350" alt="Transaction History"> | <img src="screenshots/Screenshot_20261119-075808_Kasir UMKM.png" width="350" alt="Date Selection"> | <img src="screenshots/Screenshot_20261119-075818_Kasir UMKM.png" width="350" alt="Google Sheets Sync"> |
+| Home | Transaction Detail | Transaction History | Date Selection | Google Sheets Sync | Catalog Edit |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| <img src="screenshots/Screenshot_20261119-075722_Kasir UMKM.png" width="350" alt="Home"> | <img src="screenshots/Screenshot_20261119-075750_Kasir UMKM.png" width="350" alt="Transaction Detail"> | <img src="screenshots/Screenshot_20261119-075758_Kasir UMKM.png" width="350" alt="Transaction History"> | <img src="screenshots/Screenshot_20261119-075808_Kasir UMKM.png" width="350" alt="Date Selection"> | <img src="screenshots/Screenshot_20261119-075818_Kasir UMKM.png" width="350" alt="Google Sheets Sync"> | <img src="screenshots/Screenshot_20261119-075851_Kasir UMKM.png" width="350" alt="Catalog Edit"> |
 ---
 
 ## Key Features
